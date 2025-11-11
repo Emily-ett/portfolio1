@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Btissam Ettazi - Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        /* CSS Variables for Color Scheme */
+        :root {
+            --navy: #003366;
+            --gray: #F5F5F5;
+            --teal: #00BFA5;
+            --white: #FFFFFF;
+            --gold: #D4AF37;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            margin: 0;
+            padding: 0;
+            color: var(--navy);
+            background-color: var(--white);
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--navy), var(--teal));
+            color: var(--white);
+            padding: 50px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 3em;
+            margin: 0;
+        }
+
+        header p {
+            font-size: 1.2em;
+            margin: 10px 0;
+        }
+
+        .contact-links {
+            margin-top: 20px;
+        }
+
+        .contact-links a {
+            color: var(--gold);
+            text-decoration: none;
+            margin: 0 10px;
+        }
+
+        section {
+            padding: 50px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        section:nth-child(even) {
+            background-color: var(--gray);
+        }
+
+        h2 {
+            color: var(--navy);
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        /* About Me */
+        .about {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+        }
+
+        .about img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            margin-right: 30px;
+        }
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .skill {
+            background: var(--teal);
+            color: var(--white);
+            padding: 5px 10px;
+            border-radius: 5px;
+        }
+.languages-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+.language {
+    background: var(--gold);
+    color: var(--navy);
+    padding: 6px 18px;
+    border-radius: 20px;
+    font-weight: 600;
+    font-size: 1.05em;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+    letter-spacing: 0.5px;
+    transition: background 0.3s, color 0.3s;
+}
+.language:hover {
+    background: var(--navy);
+    color: var(--gold);
+}
+        /* My Hobbies */
+        .hobbies-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 30px;
+            justify-items: center;
+        }
+
+        .hobby-card {
+            background: var(--white);
+            border: 1px solid var(--gray);
+            border-radius: 8px;
+            padding: 20px;
+            text-align: center;
+            transition: transform 0.3s, box-shadow 0.3s;
+            width: 220px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+        }
+        .hobby-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+        }
+        .hobby-card img {
+            width: 80px;
+            height: 80px;
+            object-fit: contain;
+            margin-bottom: 15px;
+        }
+        .hobby-card h3 {
+            margin: 10px 0 5px 0;
+        }
+
+        /* Contact */
+        .contact-form {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .contact-form input, .contact-form textarea {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid var(--gray);
+            border-radius: 5px;
+        }
+
+        .contact-form button {
+            background: var(--teal);
+            color: var(--white);
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        /* Footer */
+        footer {
+            background: var(--navy);
+            color: var(--white);
+            text-align: center;
+            padding: 20px 10px;
+        }
+        .footer-hobbies {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 40px;
+            flex-wrap: wrap;
+            margin-bottom: 10px;
+        }
+        .footer-hobby {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 5px;
+        }
+        .footer-hobby img {
+            width: 36px;
+            height: 36px;
+            border-radius: 5px;
+        }
+
+        @media (max-width: 768px) {
+            .about {
+                flex-direction: column;
+                text-align: center;
+            }
+            .hobbies-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+        @media (max-width: 480px) {
+            .hobbies-grid {
+                grid-template-columns: 1fr;
+            }
+            .footer-hobbies {
+                flex-direction: column;
+                gap: 18px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <h1>Btissam Ettazi</h1>
+        <p>A futur Developer</p>
+        <div class="contact-links">
+            <a href="mailto:btissam.ettazi@example.com">Email</a>
+            <a href="https://linkedin.com/in/btissamettazi" target="_blank">LinkedIn</a>
+        </div>
+    </header>
+
+    <!-- About Me -->
+    <section id="about">
+        <h2>About Me</h2>
+        <div class="about">
+            <img src="C:\Users\user\Pictures\an animated girl wit.png" alt="Btissam Ettazi">
+            <div>
+                <p>Hi, I'm Btissam Ettazi,As a first-year digital developer, I dive into my studies like code into a canvas—each line a spark, each project a step toward shaping the future I imagine.</p>
+                <h3>Skills</h3>
+                <div class="skills">
+                    <span class="skill">HTML</span>
+                    <span class="skill">CSS</span>
+                </div>
+            </div>
+        </div>
+    </section>
+<section id="languages">
+    <h2>Languages I Speak</h2>
+    <div class="languages-list">
+        <span class="language">Arabic</span>
+        <span class="language">English</span>
+        <span class="language">French</span>
+        <span class="language">Beginner in Spanish</span>
+    </div>
+</section>
+    <!-- My Hobbies -->
+    <section id="hobbies">
+        <h2>My Hobbies</h2>
+        <div class="hobbies-grid">
+            <div class="hobby-card">
+                <img src="C:\Users\user\Pictures\an orange basketball.png" alt="Basketball">
+                <h3>Basketball</h3>
+                <p>Playing basketball helps me stay active, work in a team, and have fun!</p>
+            </div>
+            <div class="hobby-card">
+                <img src="C:\Users\user\Pictures\an open notebook wit.png" alt="Writing">
+                <h3>Writing</h3>
+                <p>I enjoy expressing thoughts and creativity through stories and articles.</p>
+            </div>
+            <div class="hobby-card">
+                <img src="C:\Users\user\Pictures\an open book being r.png" alt="Reading">
+                <h3>Reading</h3>
+                <p>Reading is my window to new knowledge, perspectives, and worlds.</p>
+            </div>
+            <div class="hobby-card">
+                <img src="C:\Users\user\Pictures\a hand drawing with .png" alt="Painting">
+                <h3>Painting</h3>
+                <p>Creating colorful artwork allows me to relax and express my imagination.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <form class="contact-form">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Your Message" rows="5" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-hobbies">
+            <div class="footer-hobby">
+                <img src="https://img.icons8.com/color/48/000000/basketball.png" alt="Basketball">
+                <span>Basketball</span>
+            </div>
+            <div class="footer-hobby">
+                <img src="https://img.icons8.com/clouds/48/000000/writer-male.png" alt="Writing">
+                <span>Writing</span>
+            </div>
+            <div class="footer-hobby">
+                <img src="https://img.icons8.com/color/48/000000/open-book--v2.png" alt="Reading">
+                <span>Reading</span>
+            </div>
+        </div>
+        <p>&copy; 2025 Btissam Ettazi. All rights reserved.</p>
+    </footer>
+
+    <script>
+        // Smooth scrolling for navigation (if you add nav links later)
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Form submission alert (basic)
+        document.querySelector('.contact-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you for your message! I will get back to you soon.');
+            this.reset();
+        });
+    </script>
+</body>
+</html>
